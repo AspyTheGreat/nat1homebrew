@@ -14440,6 +14440,691 @@
         "SGT",
         "TP"
       ]
+    },
+    {
+      "name": "Reclaim",
+      "source": "AspysGuidetoInfinitum",
+      "level": 10,
+      "school": "T",
+      "time": [
+        {
+          "number": 8,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "an original fragment of the building and diamond dust worth 60,000 GP, which the spell consumes. The diamond dust is not required if you harbor a piece of creation or internal void energy"
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "entries": [
+        "You must remain at the building's original site throughout the casting. You touch the remains of a destroyed or dilapidated building and name a date on which it stood. There is no size limit to the building this spell can restore. At the end of the casting, the building reforms on its original foundations as it existed at a moment you specify on that date. You can identify the moment by an event you know occurred there, such as the instant before a fire reached the roof. If you name only a date, the building returns as it stood at local noon.",
+        {
+          "type": "entries",
+          "name": "Scope of Restoration",
+          "entries": [
+            "The spell restores the building's structure and everything permanently attached to it at the chosen moment, including doors, windows, locks, murals, and mechanical fixtures. It restores the wear, damage, inscriptions, and alterations present at that moment. A wall broken open on the date you choose returns with the same opening. Creatures and loose objects, such as furniture, are not restored."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Domain Sanctuary",
+          "entries": [
+            "When the building is restored, you can dedicate it to one domain you own. For the next 24 hours, the building becomes a sanctuary for you, your allies, and your followers. Clean water replenishes its troughs and other designated drinking vessels, and nourishing food appears at customary mealtimes in sufficient quantities for those sheltering within.",
+            "An eligible creature that finishes a Short Rest within the sanctuary reduces its Exhaustion level by 1. An eligible creature that finishes a Long Rest there reduces its Exhaustion level by 3 instead of the reduction normally provided by that rest.",
+            "While the sanctuary is active, the building and its permanently attached fixtures cannot be damaged or destroyed by magical or nonmagical means. This protection applies to the structure and its fixtures. Creatures and loose objects inside remain subject to harm."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Pledged Creation",
+          "entries": [
+            "Before the initial 24-hour sanctuary ends, you can pledge one spell slot of level 10 or higher to sustain it. The pledged slot becomes unavailable. You cannot expend it, recover it by resting or other means, or pledge it to another effect while it sustains this sanctuary.",
+            "The sanctuary becomes permanent after 100 days of active support from the pledged slot. Once it becomes permanent, its benefits continue without the pledge, and the slot becomes available again. If the slot was expended, you must recover it normally before using it."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Temporarily Withdrawing the Pledge",
+          "entries": [
+            "You can temporarily withdraw the pledge for 24 hours, making the slot available for other purposes. If the slot was expended, withdrawing the pledge does not restore it.",
+            "During those 24 hours, the sanctuary produces no food or water, grants no additional Exhaustion recovery, and loses its protection against damage and destruction. Progress toward permanence pauses, but all previously accumulated days remain credited.",
+            "Withdrawing the pledge has no fixed Faith cost. However, followers who lose the sanctuary's protection or amenities may lose confidence in you, reducing your faith in the assigned domain as determined by the DM.",
+            "At the end of the 24 hours, the slot becomes unavailable again, even if you expended it during the withdrawal. If the building still stands, its sanctuary benefits resume and progress toward permanence continues. Damage suffered while the pledge was withdrawn remains."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "You’re a Sword Now",
+      "source": "AspysGuidetoInfinitum",
+      "level": 10,
+      "school": "T",
+      "time": [
+        {
+          "number": 1,
+          "unit": "minute"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a weapon of your choice, engraved with the target's true name and inlaid with powdered diamonds, emeralds, amber, rubies, and sapphires, each type worth at least 10,000 GP. Any object that can be considered an improvised weapon does not count towards this material."
+      },
+      "duration": [
+        {
+          "type": "permanent",
+          "ends": [
+            "dispel"
+          ]
+        }
+      ],
+      "entries": [
+        "You touch one creature and the weapon used in the casting. A willing target transforms without making a saving throw. An unwilling target is eligible only if the sum of its Intelligence, Wisdom, and Charisma scores is less than 30, and it must make a Charisma saving throw. On a successful save, the spell ends without transforming it.",
+        "A willing target or a target that fails its save merges with the weapon, which becomes a sentient magic weapon. The target's worn and carried equipment falls into its former space.",
+        {
+          "type": "entries",
+          "name": "Life as a Weapon",
+          "entries": [
+            "The creature retains its memories, personality, loyalties, and Intelligence, Wisdom, and Charisma scores. It can see and hear within 60 feet of itself and speak any language it knew before the transformation. It can communicate telepathically with a creature holding it or attuned to it.",
+            "The weapon retains its existing properties and gains those granted by this spell. The transformed creature can speak, make decisions, and activate the weapon's properties. Activating a property that requires an action, Bonus Action, or Reaction uses the corresponding action of its willing wielder. The weapon has no separate turn or pool of actions.",
+            "When the transformed creature activates a property that requires a spell attack roll or saving throw, it uses a +11 spell attack bonus and a spell save DC of 21.",
+            "Except as permitted by this spell or the weapon's properties, the creature cannot move independently, cast spells, maintain Concentration, or use its former game statistics and features. It requires no food, drink, air, or sleep."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Properties of the Day",
+          "entries": [
+            "When the transformation occurs and at each dawn thereafter, the weapon prepares two properties of its choice from the list below. Homebound is always prepared and does not count against these choices. Prepared properties remain available until the next dawn, when the weapon can choose again.",
+            "The weapon decides whether to grant each property's benefits to its wielder and can withhold or restore those benefits at any time without an action."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "type": "entries",
+              "name": "Keen",
+              "entries": [
+                "The wielder gains a +2 bonus to attack and damage rolls made with the weapon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Hungry",
+              "entries": [
+                "Once on each of the wielder's turns, when the wielder hits a target with the weapon, the attack deals an extra {@damage 3d8} Force damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Guardian",
+              "entries": [
+                "The wielder gains a +2 bonus to AC while holding the weapon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Homebound (Always Prepared)",
+              "entries": [
+                "Using its willing wielder's Bonus Action, the weapon can fly up to 60 feet into the free hand of a willing creature it can see. If unattended, it can instead use the Bonus Action of a willing creature attuned to it. A creature currently holding the weapon must release it for this movement to occur."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Impart Mastery",
+              "entries": [
+                "The wielder gains proficiency with the weapon and can use its mastery property."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Shared Burden",
+              "entries": [
+                "The transformed creature can maintain the weapon's attunement on behalf of one willing wielder. That wielder gains the benefits of attunement to the weapon without using one of its attunement slots. The wielder no longer needs to meet the weapon's attunement prerequisites. If this property is no longer prepared, the attunement ends."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Shared Fortitude",
+              "entries": [
+                "The transformed creature can cast spells provided by the weapon's existing properties, using the wielder's appropriate action and expending the weapon's charges or other resources as normal. It can maintain Concentration on one such spell independently of its wielder.",
+                "Whenever the wielder takes damage, the weapon must make a Constitution saving throw to maintain Concentration, using the wielder's Constitution saving throw modifier and the normal DC for that damage. Its Concentration ends if it is destroyed, its wielder has the Incapacitated condition, or Shared Fortitude is no longer prepared."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ingrained Teachings",
+              "entries": [
+                "When preparing this property, the weapon chooses one feat the transformed creature possessed or one class feature it gained at a particular class level before the transformation. Its wielder gains that feat or that feature's benefits at the chosen level while wielding the weapon. Later improvements to the feature are not included.",
+                "The DM determines how any associated resources, uses, choices, or prerequisites apply. Withholding, transferring, or preparing this property again does not replenish expended uses or resources."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Return to Flesh",
+          "entries": [
+            "When the spell ends, the creature returns to its original form in the nearest unoccupied space it can occupy, with the Hit Points it had when transformed. The original weapon remains beside it if intact.",
+            "Destroying the weapon ends the spell. In that case, the creature returns with 0 Hit Points and has the Unconscious condition. It is subject to the normal rules for death saving throws."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Inheritance of Wounds",
+      "source": "AspysGuidetoInfinitum",
+      "level": 10,
+      "school": "N",
+      "time": [
+        {
+          "number": 1,
+          "unit": "minute"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "unlimited"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "an idol depicting you, made by mortals and worth at least 10,000 GP"
+      },
+      "duration": [
+        {
+          "type": "permanent",
+          "ends": [
+            "dispel"
+          ]
+        }
+      ],
+      "entries": [
+        "Choose one willing living creature and the idol used in the casting. You must be able to see the creature and the idol, either directly or through a magical effect that allows you to perceive their surroundings. The target regains all its Hit Points. You can also transfer diseases and curses of your choice from the target into the idol, restore missing body parts, and transfer reductions to the target's Hit Point maximum. Resolve any restoration of its Hit Point maximum before restoring its Hit Points.",
+        {
+          "type": "entries",
+          "name": "Inheritance Slots",
+          "entries": [
+            "The idol has a number of inheritance slots equal to its value in GP divided by 5,000, rounded down. An idol worth 10,000 GP therefore has two slots.",
+            "Restoring Hit Points alone requires no inheritance slot. If you transfer any other affliction or restore a missing body part, the target occupies one inheritance slot, regardless of how many afflictions or body parts are involved. Record the effects held in that slot and the number of Hit Points restored by the same casting.",
+            "If the target already occupies a slot in this idol, further castings add transferred effects to that slot without occupying another. Add any Hit Points restored by those castings to its recorded total. If the idol has no available slot, you can still restore Hit Points, but you cannot establish a new inheritance."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "The Idol Bears Witness",
+          "entries": [
+            "The idol visibly bears what it received. Cracks appear where bones were broken, missing limbs are reflected in the carving, and a curse might alter its face or speak through its mouth. Transferred effects are suspended while held in the idol.",
+            "Hit Points restored by a casting that establishes or adds to an inheritance remain bound to that inheritance until its other effects are resolved. Hit Points restored by a casting that only restores Hit Points are permanent and do not return to the idol."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Tending the Idol",
+          "entries": [
+            "A creature touching the idol can cast a spell or use a feature that could cure one of its stored diseases or curses, restore a missing body part represented in it, or end a stored reduction to a creature's Hit Point maximum. For that purpose, the idol counts as the afflicted creature, and all other requirements of the spell or feature still apply.",
+            "An effect resolved this way is removed from the inheritance. An effect is also removed if the original creature receives magic that would fully resolve that specific affliction or restore the corresponding body part.",
+            "When every stored effect in a creature's inheritance has been resolved, its slot becomes available again. Any Hit Points restored through that inheritance become permanent. Ordinary Hit Point restoration does not resolve other stored effects. Mundane repairs can restore the idol's appearance while leaving its inheritances intact."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "The Inheritance Returns",
+          "entries": [
+            "If the idol breaks, every unresolved inheritance it holds returns to its original creature, regardless of distance or plane. If one casting of this spell is dispelled, only the unresolved effects and recorded Hit Point restoration associated with that casting return.",
+            "Transferred curses and diseases resume from the state they occupied when transferred. Restored body parts are lost again, and reductions to the creature's Hit Point maximum return. The creature then loses Hit Points equal to the recorded restoration being returned, to a minimum of 0.",
+            "Effects already resolved through tending the idol do not return. If the original creature is dead, the returning inheritance takes effect immediately after that creature is restored to life."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chains of Final Custody",
+      "source": "AspysGuidetoInfinitum",
+      "level": 10,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "minute"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "a chain and lock forged from adamantine worth at least 60,000 GP, or a chain and lock fashioned from creation-ice"
+      },
+      "duration": [
+        {
+          "type": "permanent",
+          "ends": [
+            "dispel"
+          ]
+        }
+      ],
+      "entries": [
+        "You fasten the chain used in the casting to one willing creature or one creature that has the {@condition Incapacitated} condition. A willing target is bound without making a saving throw. An unwilling target must make a Charisma saving throw. On a successful save, the spell ends without binding it. On a failed save, the chain binds to the target, which becomes the prisoner for this spell.",
+        "The spell imposes no condition on the prisoner by itself. The prisoner can move and act normally, subject to the chain's physical limitations and the effects described below.",
+        {
+          "type": "entries",
+          "name": "Custody",
+          "entries": [
+            "A creature other than the prisoner can take custody by holding the chain's free end. Only one creature can be the custodian at a time. If multiple creatures hold the free end, the existing custodian retains custody until it releases the chain. If no custodian exists, the first creature to take hold becomes the custodian.",
+            "Custody ends immediately when the custodian releases the chain. The chain remains bound to the prisoner even when no creature holds its free end.",
+            "If the prisoner changes size or form, the chain changes to fit. If the new form has no solid body, the chain hangs around it and moves with it. An effect that absorbs or sheds the prisoner's equipment leaves the chain attached.",
+            "If the prisoner attempts to take custody of itself by grasping the chain's free end, it gains the {@condition Stunned} condition until the end of its next turn. This attempt does not grant it custody."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Buddy System",
+          "entries": [
+            "Whenever the prisoner teleports, enters another plane or extradimensional space, or uses a magical effect to pass through a solid barrier, the chain and its current custodian accompany it. This occurs even if the effect would normally transport only the prisoner.",
+            "The custodian appears in the nearest unoccupied space it can occupy at the prisoner's destination or on the prisoner's side of the barrier. It brings everything it wears or carries, excluding other creatures. If there is no custodian, only the chain accompanies the prisoner.",
+            "This movement occurs as part of the prisoner's movement or transportation and requires no action from the custodian. "
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Release",
+          "entries": [
+            "Unlocking or destroying the chain, or dispelling this spell, ends the binding.",
+            "If the prisoner dies, the chain remains bound to its remains. If those remains are destroyed, the chain persists at their last location. If the prisoner is restored to life elsewhere while the spell persists, the chain reappears bound to it, and the current custodian accompanies the chain as described in Buddy System."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Champion’s Answer",
+      "source": "AspysGuidetoInfinitum",
+      "level": 10,
+      "school": "A",
+      "time": [
+        {
+          "number": 1,
+          "unit": "reaction",
+          "condition": "which you take when you receive a prayer directed to you for intervention"
+        }
+      ],
+      "range": {
+        "type": "special"
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "special"
+        }
+      ],
+      "entries": [
+        "When you receive the prayer, you mentally picture the petitioner and choose a willing mortal champion known to you. The champion hears the prayer in the petitioner's own words, knows who sent it, and can accept or decline the charge as part of your casting, without taking an action.",
+        "The petitioner and champion can be at any distance from you, including on different planes on the same metaplane. This spell conveys the prayer and the power to answer it. Any manifestation described below appears at the petitioner's location without physically transporting the champion.",
+        {
+          "type": "entries",
+          "name": "Immediate Intervention",
+          "entries": [
+            "If the petitioner invoked Divine Intervention or a similar feature that specifies an effect, the champion delivers that effect through the petitioner immediately. Resolve the effect using the feature's normal rules, including its permitted effects, targets, range, duration, and resource expenditure.",
+            "If the effect requires a spellcasting ability, spell attack bonus, or spell save DC, use the champion's statistics. The petitioner maintains any required Concentration.",
+            "The champion can manifest as a voice, a hand over the petitioner's own, or a figure visible for the instant of casting. This manifestation occupies no space, has no separate turn, and takes no actions beyond delivering the effect. Once the effect is delivered, this casting ends, although the delivered effect continues for its normal duration."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Entrusted Prayer",
+          "entries": [
+            "If the prayer asks for an outcome without specifying a mechanical effect, you can entrust it to the champion for up to 7 days. When you cast this spell, choose one spell of level 9 or lower that is NOT wish and has a casting time other than a Reaction. The champion gains the ability to cast that spell once at its lowest level without expending a spell slot or providing Material components.",
+            "The champion uses your spellcasting ability, spell attack bonus, and spell save DC for the granted spell. It must provide any required Verbal and Somatic components and uses the spell's normal casting time and range. The champion maintains any required Concentration.",
+            "The champion chooses when, where, and on whom to cast the granted spell in pursuit of the prayer. It interprets how best to fulfill the petitioner's request and retains control over its own actions.",
+            "The grant ends when the champion completes the casting, willingly relinquishes the miracle, or 7 days elapse. A spell cast using the grant continues for its normal duration even after the grant ends."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rend Domain",
+      "source": "AspysGuidetoInfinitum",
+      "level": 11,
+      "school": "T",
+      "time": [
+        {
+          "number": 8,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "entries": [
+        "You transfer your claim over one domain you own to a willing creature you touch. The recipient must own a plane of existence and remain in contact with you throughout the casting. You must retain your claim, and the recipient must remain willing and continue to own a plane, until the casting is complete.",
+        "During the casting, manifestations of the domain gather around you and pass into the recipient. Their appearance reflects your relationship with the domain and the recipient's nature.",
+        {
+          "type": "entries",
+          "name": "Transfer of Authority",
+          "entries": [
+            "When the casting is complete, the recipient assumes your claim over the domain, and your claim ends. If you share the domain with other beings, only your own claim is transferred. Their claims remain in effect.",
+            "The recipient does not need to meet the Faith threshold normally required to cast {@spell Assume Domain|AspysGuidetoInfinitum}. This spell transfers an existing claim."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Domain Expansion",
+          "entries": [
+            "After the transfer, both you and the recipient recalculate your number of distinct claimed domains and gain or lose benefits from the Domain Expansion table accordingly.",
+            "A shared claim counts as one claimed domain. If the recipient already holds a claim over the transferred domain, receiving your claim does not increase its number of distinct claimed domains."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Faith and Allegiance",
+          "entries": [
+            "The transfer does not transfer Faith. Existing followers continue to provide Faith to the entities they worship until their worship changes, as described in the Faith and Worship variant rule.",
+            "Creatures, objects, and places associated with the domain retain their identities and allegiances. An effect that explicitly recognizes the holder of the transferred claim recognizes the recipient once the transfer is complete."
+          ]
+        },
+        "If the casting is interrupted or its requirements cease to be satisfied, the transfer fails and your claim remains yours."
+      ]
+    },
+    {
+      "name": "Where the Dead Drift",
+      "source": "AspysGuidetoInfinitum",
+      "level": 11,
+      "school": "C",
+      "time": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "special"
+        }
+      ],
+      "entries": [
+        "You must have a Wisdom score of at least 18 and a Constitution score of at least 18 to cast this spell.",
+        "You and up to eight willing creatures who link hands with you are transported bodily into the hidden Spirit Plane. You cannot choose your arrival location. The Spirit Plane carries the souls of the dead along vast spirit streams toward their final destination planes.",
+        {
+          "type": "entries",
+          "name": "Uncertain Arrival",
+          "entries": [
+            "When you arrive, make a {@dc 26} Wisdom (Survival) check. On a successful check, the group arrives on stable ground beside a spirit stream. On a failed check, the group arrives caught in a stream and immediately suffers a Spirit Realm Mishap determined by the DM.",
+            "This arrival check does not count toward the successes or failures of navigation."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Beyond the Metaplanar Barriers",
+          "entries": [
+            "The barriers separating the Astral Sea, Riftspace, and Far Realm do not divide the Spirit Plane. Its streams can carry travelers toward destinations in any of those metaplanes. A mistaken route or an uncontrolled fall into a stream can carry you beyond the metaplane from which you entered."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Navigating the Spirit Plane",
+          "entries": [
+            "Choose an intended destination, such as a plane, world, or known location. Navigating toward it takes 1 hour. At the end of each 10-minute interval, make a {@dc 26} Wisdom (Survival) check. Track your successful and failed navigation checks separately.",
+            "After three successful navigation checks, you identify a safe route. No further navigation checks are required for the remainder of that journey, and the group reaches an appropriate exit at the end of the hour. Mishaps already suffered remain in effect until resolved.",
+            "After three failed navigation checks, the group is swept toward an unintended exit chosen by the DM. This exit can lead to a destination in any metaplane. Each failed check also causes a Spirit Realm Mishap, including the third failure."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Shared Navigation",
+          "entries": [
+            "Another creature can assist with a navigation checks only if it has also cast this spell during the current journey. Casting this spell to assist while accompanying an existing journey links the assisting caster to that journey without transporting the group again or resetting its progress. The original caster is then able to add the helper's proficiency bonus to the checks",
+            "The assisting creature must remain with the navigator and spend the relevant 10-minute interval helping interpret and traverse the spirit streams. Merely knowing or being able to cast this spell does not qualify a creature to assist."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Spirit Realm Mishaps",
+          "entries": [
+            "Each failed arrival or navigation check causes a mishap determined by the DM. Consequences can include separation from the group, attachment to a dangerous spirit stream, a hostile encounter, injury, death, rejection from the spell's passage, or the immediate ending of the spell.",
+            "A rejected creature is expelled through an exit chosen by the DM and can emerge on another plane or metaplane. If a mishap ends the spell immediately, all travelers still sustained by that casting are expelled. They might emerge together or at separate destinations, according to the mishap.",
+            "Separated travelers cannot benefit from the group's subsequent safe passage unless they rejoin it."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Departure",
+          "entries": [
+            "Crossing an exit transports you bodily to its destination. Following a successfully navigated route brings you to the intended plane or world, at a location determined by the DM.",
+            "You can abandon navigation and cast this spell again to transport yourself and up to eight willing creatures who link hands with you to another unpredictable location within the Spirit Plane. Resolve a new arrival check and begin a new journey with no accumulated navigation successes or failures.",
+            "For each traveler, the spell ends when that traveler leaves the Spirit Plane through its passage or is expelled by a mishap."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Missing Hour",
+      "source": "AspysGuidetoInfinitum",
+      "level": 11,
+      "school": "T",
+      "time": [
+        {
+          "number": 1,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "miles",
+          "amount": 1
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true,
+        "m": "an crystal sphere made of creation-ice which becomes an artifact"
+      },
+      "duration": [
+        {
+          "type": "permanent",
+          "ends": [
+            "discharge"
+          ]
+        }
+      ],
+      "entries": [
+        "You define a bounded region entirely within range and choose a moment within the next 24 hours. The spell removes the hour immediately following that moment from the region's future and stores it within the artifact used in the casting. The region's boundaries remain fixed at the location chosen when you cast the spell.",
+        {
+          "type": "entries",
+          "name": "The Hour Taken",
+          "entries": [
+            "At the appointed moment, the region and everything within it pass instantly to the end of the removed hour. To those inside, the transition is immediate. Creatures do not age, act, recover, or expend resources during the missing interval. Spell durations and other ongoing effects or processes within the region are suspended for that interval.",
+            "The region is inaccessible from outside until it rejoins the passage of time. Events outside it continue normally throughout the interval.",
+            "At the end of the missing hour, the region and its contents reappear in the states they occupied when the hour began. Suspended durations, effects, and processes resume. The hour stored in the artifact becomes available for release only after this skip is complete."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "The Hour Returned",
+          "entries": [
+            "After the region completes its skip, a creature within the original region can break the artifact to release the stored hour. The region then experiences one hour while no time passes outside it.",
+            "The reclaimed hour affects the region and everything currently within its boundaries, including creatures and objects that were absent when the hour was taken.",
+            "For that hour, the boundary is impassable. Creatures, objects, spells, and supernatural travel cannot cross it. Creatures within cannot perceive anything beyond the boundary, including through magical senses or divination.",
+            "Inside, time passes normally. Creatures can act, cast spells, recover, and undertake activities according to their usual requirements. Spell durations and other ongoing effects or processes advance normally throughout the reclaimed hour.",
+            "When the hour ends, the boundary disappears and the region rejoins outside time. All changes made during the reclaimed hour persist, and the spell ends."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "The Temporal Artifact",
+          "entries": [
+            "An artifact can hold only one casting of this spell at a time.",
+            "If the artifact is broken before the appointed skip begins, the spell ends and the region's time continues uninterrupted.",
+            "If the artifact is broken after the skip begins but before it is complete, the region completes its skip normally, but the removed hour is lost and cannot be reclaimed. The spell then ends.",
+            "If the artifact is broken outside the original region after the skip is complete, the stored energy dissipates without reclaiming the hour, and the spell ends."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Assume Domain",
+      "source": "AspysGuidetoInfinitum",
+      "level": 12,
+      "school": "T",
+      "time": [
+        {
+          "number": 8,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "self"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "entries": [
+        "{@b Faith (F).} To cast this spell successfully, you must possess at least {@b 50 percent of the maximum possible faith} in the chosen domain, as determined by the faith system.",
+        "You establish a claim over one domain of influence, drawing authority from the faith mortals place in you concerning that domain.",
+        "The domain must be available to assume. If another being currently holds an assumed claim over it, you must obtain a transfer through {@spell Rend Domain|AspysGuidetoInfinitum} or establish your claim through {@spell Challenge Domain|AspysGuidetoInfinitum}.",
+        "On completing the casting, you assume the domain and gain the benefits listed in its Domain Expansion table.",
+        "The domain becomes part of your recognized authority. Its manifestations reflect your identity, the understanding of your followers, and the nature of their faith.",
+        "Assuming a domain contributes toward the requirements for {@spell Apotheosis|AspysGuidetoInfinitum}."
+      ]
+    },
+    {
+      "name": "Challenge Domain",
+      "source": "AspysGuidetoInfinitum",
+      "level": 12,
+      "school": "E",
+      "time": [
+        {
+          "number": 1,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "special"
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "special"
+        }
+      ],
+      "entries": [
+        "{@b Faith (F).} You must possess at least {@b 30 percent of the maximum possible faith} in the challenged domain, as determined by the faith system.",
+        "You formally challenge another being’s claim over a domain.",
+        "Name the domain and its current holder. At the completion of the casting, the holder becomes aware of your identity, your claim, and the challenge, regardless of distance or plane.",
+        {
+          "type": "entries",
+          "name": "Agreed Resolution",
+          "entries": [
+            "You and the holder can agree upon a method of resolving the challenge and the consequences of its outcome. The contest can take any mutually accepted form, including combat, a trial, an act of creation, a demonstration of stewardship, or a judgment entrusted to others.",
+            "The agreement must specify when and how the contest concludes and how authority over the domain will be allocated. Once both parties accept, the spell binds the challenged claim to those terms. At the contest’s conclusion, the domain recognizes the resulting allocation of authority."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "A Shared Domain",
+          "entries": [
+            "If the holder refuses the challenge, or the parties cannot agree upon a method of resolution, you acquire a shared claim over the domain. Each party’s influence is proportional to their faith in that domain.",
+            "For example, if you possess 30 percent of its maximum possible faith and the holder possesses 60 percent, your respective shares of the contested authority are one-third and two-thirds.",
+            "Benefits granted by a shared claim are determined by the Domain Expansion table. Subsequent changes in faith alter the proportions according to the faith system."
+          ]
+        },
+        "{@note A response deadline will be needed in the final mechanics so an incumbent cannot postpone resolution indefinitely. I’ve left its length open here.}"
+      ]
+    },
+    {
+      "name": "Apotheosis",
+      "source": "AspysGuidetoInfinitum",
+      "level": 12,
+      "school": "T",
+      "time": [
+        {
+          "number": 24,
+          "unit": "hour"
+        }
+      ],
+      "range": {
+        "type": "point",
+        "distance": {
+          "type": "self"
+        }
+      },
+      "components": {
+        "v": true,
+        "s": true
+      },
+      "duration": [
+        {
+          "type": "instant"
+        }
+      ],
+      "entries": [
+        "You unite your assumed domains, the faith sustaining them, and your anchored planes into a divine existence.",
+        "To complete this spell, you must have assumed {@b at least five domains} and own {@b at least two planes anchored to the Astral Sea}. You must satisfy these requirements throughout the casting.",
+        "At its completion, you become a divinity. Your domains and the faith of your followers sustain your divine nature, and your anchored planes become its seats of power.",
+        "Your divine benefits are determined by the faith system and the Domain Expansion tables."
+      ]
     }
   ],
   "itemProperty": [
@@ -83803,6 +84488,140 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Faith and Worship",
+      "source": "AspysGuidetoInfinitum",
+      "ruleType": "V",
+      "entries": [
+        "Faith allows creatures of extraordinary power to acquire authority over domains of existence. Through the worship of mortals, a creature can claim domains, extend its influence, and ultimately attain divinity.",
+        {
+          "type": "entries",
+          "name": "The Origin of Worship",
+          "entries": [
+            "During an earlier Void Cycle, a pantheon discovered that creation existed to feed its primordial parents, the Void and Apocalypso. Seeking to survive the cycle’s end, those gods surrendered their own Void essence and devised another means of maintaining authority over their domains.",
+            "Mortals remained creations of the Void. Through worship, their connection to creation could be gathered into a distributed source of divine power. The gods taught mortals to pray, establish sacred practices, consecrate idols, and serve as champions. They began participating more closely in mortal lives, cultivating the faith needed to sustain their new existence.",
+            "Apocalypso arrived before their work was complete. The cycle ended, but the impulse toward worship persisted within creation. In subsequent cycles, mortals worshipped and divinities demanded worship, although its original purpose had been forgotten.",
+            "Akadi rediscovered that purpose while investigating the Void Cycle. Through the work of Daedalus and Ioun, the gods of Infinitum now possess something their predecessors lacked. They have time to gather faith and complete the path."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Eligibility",
+          "entries": [
+            "Any creature that has grown beyond the ordinary limits of mortal power can attempt to wield faith. A Challenge Rating or character level above 20 is required.",
+            "A creature can acquire followers and receive worship before becoming eligible. Eligibility determines when it can use that faith to establish supernatural authority."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Faith and Worship",
+          "entries": [
+            "Faith is a mortal’s trust in a creature’s authority concerning a particular domain. Worship expresses that trust through prayer, observance, offerings, service, or conduct.",
+            "A creature acquires faith through the actions of its followers. It need not choose a domain in advance. The DM determines which domains their worship supports.",
+            "For example, sailors who invoke a patron’s protection, maintain storm shelters in their name, and heed their warnings can provide faith in Hurricanes. Historians who entrust records to a patron, preserve testimony, and recover forgotten names in their name can provide faith in the Past. Those who follow a patron’s prophecies, prepare for foretold events, and dedicate undertakings to future generations can provide faith in the Future. Builders who consecrate foundations, teach apprentices in a patron’s name, and trust their guidance can provide faith in Architecture or Crafting. Judges who seek a patron’s guidance before passing sentence can provide faith in Justice or Wisdom, while granting clemency according to their teachings can provide faith in Mercy or Forgiveness. Travelers who dedicate departures to a patron, innkeepers who offer sanctuary under their symbol, and communities that consecrate gateways in their name can provide faith in Travelers, Destinations, or Doors.",
+            "Knowledge of a creature’s existence alone provides no faith. Public declarations, frightened obedience, and ceremonial gestures contribute when they express sincere belief in that creature’s authority."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Measuring Faith",
+          "entries": [
+            "Each domain has a maximum possible amount of Faith, an unimportant number determined by the DM. An entity’s faith in that domain is expressed as a percentage of that maximum. Faith can be distributed among multiple entities, with any remainder unclaimed.",
+            "Increasing faith strengthens the creature’s following and its position within the domain. Benefits from the {@table Domain Expansion|AspysGuidetoInfinitum} table depend on the number of domains claimed.",
+            {
+              "type": "table",
+              "colLabels": [
+                "Faith in a Domain",
+                "Effect"
+              ],
+              "colStyles": [
+                "col-3",
+                "col-9"
+              ],
+              "rows": [
+                [
+                  "10 percent",
+                  "You perceive the domain’s Faith Breakdown."
+                ],
+                [
+                  "30 percent",
+                  "You meet the faith requirement for {@spell Challenge Domain|AspysGuidetoInfinitum}."
+                ],
+                [
+                  "50 percent",
+                  "You meet the faith requirement for {@spell Assume Domain|AspysGuidetoInfinitum}."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Faith Breakdown",
+          "entries": [
+            "While you possess at least 10 percent of a domain’s maximum possible Faith, you understand its distribution. You know which entities receive faith in the domain, the percentage each receives, which entities hold a claim over it, and how much faith remains unclaimed.",
+            "This awareness reveals the distribution of faith. Discovering the locations, identities, and practices of individual worshippers requires investigation."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Acquiring Another Entity’s Faith",
+          "entries": [
+            "An entity can receive faith in a domain without holding a claim over it. To acquire that entity’s faith, you must win the worship of the mortals who provide it.",
+            "A sect might change its allegiance after witnessing your deeds, accepting your teachings, receiving your protection, or losing confidence in its former patron. The DM determines how these changes redistribute faith. Individual mortals remain free to maintain, divide, or change their worship."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Claiming Domains",
+          "entries": [
+            "Faith and ownership are distinct. A creature with sufficient faith establishes or contests a domain claim through the following spells.",
+            {
+              "type": "table",
+              "colLabels": [
+                "Spell",
+                "Effect"
+              ],
+              "colStyles": [
+                "col-3",
+                "col-9"
+              ],
+              "rows": [
+                [
+                  "{@spell Assume Domain|AspysGuidetoInfinitum}",
+                  "With at least 50 percent Faith and ownership of a plane, claim an available domain."
+                ],
+                [
+                  "{@spell Challenge Domain|AspysGuidetoInfinitum}",
+                  "With at least 30 percent Faith, challenge an existing holder. The parties can agree to a contest. If the holder refuses or no resolution method is agreed upon, they share authority in proportion to their respective faith."
+                ],
+                [
+                  "{@spell Rend Domain|AspysGuidetoInfinitum}",
+                  "Transfer your existing claim to a willing creature that owns a plane."
+                ]
+              ]
+            },
+            "Winning an incumbent’s worshippers changes the distribution of faith. Their domain claim persists until transferred or altered through these spells."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Domain Expansion",
+          "entries": [
+            "Count the distinct domains you have successfully claimed. A shared claim counts as one domain. Multiple claims or shares within the same domain count once.",
+            "The benefits in the {@table Domain Expansion|AspysGuidetoInfinitum} table are cumulative. Their manifestations reflect your domains and the practices of your followers."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Apotheosis",
+          "entries": [
+            "A creature that has assumed at least five distinct domains and owns at least two planes anchored to the Astral Sea can complete {@spell Apotheosis|AspysGuidetoInfinitum} and become a divinity.",
+            "Its domains, anchored planes, and the faith of its followers sustain its divine existence."
+          ]
+        }
+      ]
     }
   ],
   "table": [
@@ -89095,6 +89914,42 @@
           "The World",
           "When you finish a short rest, choose 3 creatures that you can see. These creatures can regain one spell slot whose level can be as high as your (proficiency bonus - 1), or they can regain one use of a class/subclass feature that recharges on a long rest.",
           "On your turn, choose a creature within 60ft and force it to make a Wisdom saving throw. On a failure for one minute, anytime it rolls a 20 on the {@dice d20} it is turned into a 19 and anytime it rolls 1-4 on the {@dice d20} it is turned into a 5. The creature can make the save again at the end of it's turn."
+        ]
+      ]
+    },
+    {
+      "name": "Domain Expansion",
+      "source": "AspysGuidetoInfinitum",
+      "type": "table",
+      "caption": "Domain Expansion",
+      "colLabels": [
+        "Domains Claimed",
+        "Benefit"
+      ],
+      "colStyles": [
+        "col-3",
+        "col-9"
+      ],
+      "rows": [
+        [
+          "1 — Divine Awareness",
+          "You perceive prayers deliberately addressed to you concerning your claimed domains, regardless of distance or plane. Once per hour, you can focus on one petitioner, understand their prayer, and send a reply of up to 25 words directly to their mind. The petitioner understands your meaning even if you share no language. Your response, and any actions you take to fulfill the prayer, can increase or decrease your faith in that domain according to how mortals respond, as determined by the DM."
+        ],
+        [
+          "2 — Consecration",
+          "You can consecrate a mortal-made idol depicting you by touching it throughout a 1-minute rite. As a Magic action, you can perceive through one of your consecrated idols, seeing and hearing as though you occupied its space and speaking through it in your own voice. This connection lasts until you end it or have the Incapacitated condition. While connected, you are unaware of your body's surroundings. If an idol is actively worshiped by more than 1,000 mortals and is within the same metaplane as you, you can take a Magic action to teleport yourself and your worn and carried equipment to an unoccupied space within 10 feet of it. Once you teleport using this benefit, you cannot do so again for 7 days."
+        ],
+        [
+          "3 — Investiture",
+          "You can appoint willing mortal followers as your champions and grant them supernatural charms appropriate to your claimed domains. A champion must worship you in connection with at least one of those domains. As a Magic action, you can grant a charm to a champion you touch, withdraw a charm you granted regardless of distance or plane, or transfer an existing charm to another eligible champion you touch. Transferring a charm preserves its remaining uses and duration. You can have as many active charms/champions as your character level."
+        ],
+        [
+          "4 — Divine Wellspring",
+          "The faith of your followers deepens your reserves of creation. You gain one additional spell slot of each level available to a full caster of your character level. You gain these slots even if you have no Spellcasting feature, and you regain all expended slots granted by this benefit when you finish a Long Rest. As your character level increases, you gain slots for newly available spell levels. You can use these slots to cast spells you know or have prepared. If you have no spellcasting ability, choose Intelligence, Wisdom, or Charisma as your spellcasting ability for these slots. Additionally, once on each of your turns when you hit a target with a weapon attack or an Unarmed Strike, you can expend one slot granted by this benefit to deal an extra 1d8 Force damage per level of the slot to that target."
+        ],
+        [
+          "5 — Divine Continuance",
+          "When you die, your identity can endure through the faith of your living mortal worshippers. While at least one such worshipper remains, you can reform on a plane you own. The DM determines the time required, the state in which you return, and any circumstances that prevent your return. Additionally, you satisfy the domain requirement for {@spell Apotheosis|AspysGuidetoInfinitum}."
         ]
       ]
     }
