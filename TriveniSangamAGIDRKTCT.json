@@ -82040,7 +82040,7 @@
       "prerequisite": [
         {
           "level": {
-            "level": 9,
+            "level": 13,
             "class": {
               "name": "Ranger",
               "source": "DRK",
@@ -82054,7 +82054,7 @@
       ],
       "entries": [
         "You can create two vials of {@item wyvern poison} in addition to your other poisons whenever you finish a long rest.",
-        "When improving your skill in the poisoner profession, the time required to do so is reduced by a quarter."
+        "The time required to create and enhance poisons is reduced by half."
       ]
     },
     {
@@ -82135,7 +82135,7 @@
       ],
       "entries": [
         "You can create two doses of {@item Purple Worm Poison} in addition to your other poisons whenever you finish a long rest.",
-        "The time required to create and enhance poisons is reduced by half."
+        "You can dip twice the amount of ammunition/ attacks worth of poison using your bonus action."
       ]
     },
     {
