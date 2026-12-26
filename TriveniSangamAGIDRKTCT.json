@@ -59166,7 +59166,8 @@
       "entries": [
         "{@i 15th-level Horizon Walker feature}",
         "Your ability to move between planes enables you to slip through the planar boundaries to lessen the harm done to you during battle. You can use your ethereal step feature on a reaction as a response to taking damage.",
-        "Additionally, when you start your turn in the ethereal plane or enter it for the first time on a turn, you can choose to instead stay in the boundary between your current plane and the ethereal plane. When you do so you are {@condition invisible} and cannot be detected by senses other than truesight and gain resistance to all damage except force. The damage you deal is also halved, unless it is force damage."
+        "Additionally, when you start your turn in the ethereal plane or enter it for the first time on a turn, you can choose to instead stay in the boundary between your current plane and the ethereal plane. When you do so your appearance turns transluscent and you gain resistance to all damage except force. The damage you deal is also halved, unless it is force damage.",
+        "You can return to the material plane at any point using a free action, and you take {@damage 1d8} force damage at the end of each turn you remain in the boundary."
       ]
     },
     {
