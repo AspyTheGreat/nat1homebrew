@@ -4993,6 +4993,906 @@
       ]
     },
     {
+      "name": "Ascendant Overseer - Gamma, the Living Kiln",
+      "shortName": "Gamma",
+      "source": "agidm",
+      "size": [
+        "H"
+      ],
+      "type": "aberration",
+      "alignment": [
+        "L",
+        "E"
+      ],
+      "ac": [
+        {
+          "ac": 29,
+          "from": [
+            "natural armor"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 3780,
+        "formula": "56d100 + 952"
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 150,
+        "canHover": true
+      },
+      "str": 29,
+      "dex": 32,
+      "con": 44,
+      "int": 38,
+      "wis": 26,
+      "cha": 24,
+      "save": {
+        "dex": "+22",
+        "con": "+28",
+        "int": "+25",
+        "wis": "+19",
+        "cha": "+18"
+      },
+      "skill": {
+        "arcana": "+25",
+        "perception": "+19",
+        "intimidation": "+18",
+        "acrobatics": "+22"
+      },
+      "senses": [
+        "truesight 300 ft."
+      ],
+      "passive": 29,
+      "languages": [
+        "Deep Speech",
+        "telepathy 120 ft."
+      ],
+      "cr": {
+        "cr": "40"
+      },
+      "resist": [
+        "necrotic",
+        "psychic",
+        "radiant"
+      ],
+      "immune": [
+        "fire",
+        "poison",
+        {
+          "immune": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks"
+        }
+      ],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "frightened",
+        "paralyzed",
+        "poisoned"
+      ],
+      "trait": [
+        {
+          "name": "Legendary Resistance (7/Day)",
+          "entries": [
+            "If Gamma fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Kilncasting",
+          "entries": [
+            "Gamma invents each spell as he casts it using Invent Flame. These are 9th-level spells with verbal and somatic components, no material components, and no concentration requirement. The spell save DC is 28. The casting is perceptible and can be interrupted like other spellcasting. Gamma must have a clear path to a point he chooses as a spell's origin. All of the spell's fire is magical."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Gamma uses four different Eye Rays. Before choosing the rays, Gamma can spend two unspent legendary actions from his current pool to use six different Eye Rays instead. Spending them this way does not use or grant a bonus action. Gamma chooses a separate target or origin for each ray and can aim multiple rays at the same creature if it is a legal target. Resolve the rays one at a time in any order Gamma chooses."
+          ]
+        },
+        {
+          "name": "Eye Rays",
+          "entries": [
+            "Choose a ray below. A creature targeted by a ray must be visible to Gamma and within 120 feet of him. For a ray that targets a point, Gamma must see the point within 120 feet and have a clear path to it.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Scorch Ray.",
+                  "entry": "The target makes a {@dc 28} Dexterity saving throw, taking 99 ({@damage 18d10}) fire damage on a failed save or half as much damage on a successful one."
+                },
+                {
+                  "type": "item",
+                  "name": "Kindling Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 55 ({@damage 10d10}) fire damage on a failed save or half as much damage on a successful one. On a failure, the target is marked until the end of Gamma's next turn. The next time that target takes fire damage from Invent Flame while marked, it takes an additional 28 ({@damage 8d6}) fire damage from the same spell, without a separate save, and the mark ends. Multiple Kindling marks on a creature do not stack."
+                },
+                {
+                  "type": "item",
+                  "name": "Backdraft Ray.",
+                  "entry": "The target makes a {@dc 26} Strength saving throw, taking 54 ({@damage 12d8}) fire damage on a failed save or half as much damage on a successful one. On a failure, Gamma also pushes the target up to 30 feet directly away from himself."
+                },
+                {
+                  "type": "item",
+                  "name": "Ashlock Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 45 ({@damage 10d8}) fire damage on a failed save or half as much damage on a successful one. On a failure, the target's speed is halved and it can't take the Dash action until the end of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Cinderblind Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 36 ({@damage 8d8}) fire damage on a failed save or half as much damage on a successful one. On a failure, it is also {@condition blinded} until the end of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Brand of the Kiln.",
+                  "entry": "Gamma marks the ground in a 10-foot-radius circle centered on a point within range. The brand lasts until the start of Gamma's next turn. The first time a creature enters the area or starts its turn there while this brand lasts, it makes a {@dc 26} Dexterity saving throw, taking 45 ({@damage 10d8}) fire damage on a failed save or half as much damage on a successful one. The appearance of the brand under a creature doesn't count as entering the area. Each creature makes this save at most once per brand. A new brand ends any earlier brand Gamma created."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Invent Flame",
+          "entries": [
+            "Gamma casts one improvised fire spell, choosing one shape and one firing mode below. All affected creatures make a {@dc 28} Dexterity saving throw, taking the listed fire damage on a failed save or half as much damage on a successful one. Gamma fixes the origin, shape, and direction when he casts the spell.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Cinder Lance.",
+                  "entry": "A 120-foot-long, 10-foot-wide line originating from Gamma. Each creature in the line makes the save against 104 ({@damage 16d12}) fire damage."
+                },
+                {
+                  "type": "item",
+                  "name": "Furnace Bloom.",
+                  "entry": "A 20-foot-radius sphere centered on a point Gamma can see within 120 feet. Each creature in the sphere makes the save against 78 ({@damage 12d12}) fire damage."
+                },
+                {
+                  "type": "item",
+                  "name": "Kiln Seam.",
+                  "entry": "A straight strip of ground up to 60 feet long and 10 feet wide, anchored at a point on the ground Gamma can see within 120 feet. The area extends 10 feet above the strip. Each creature in the area when it ignites makes the save against 65 ({@damage 10d12}) fire damage."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Flashfire.",
+                  "entry": "The spell ignites immediately. A Flashfire Kiln Seam also burns until the start of Gamma's next turn. A creature entering an active seam for the first time or starting its turn there makes the same save, but a creature makes at most one save per casting of the spell, including the save against its initial ignition."
+                },
+                {
+                  "type": "item",
+                  "name": "Hangfire.",
+                  "entry": "Visible glowing marks outline the entire threatened area when Gamma casts the spell; the marks are harmless. At the start of Gamma's next turn, the marked area erupts in its original location. Add 26 ({@damage 4d12}) fire damage to the shape's base damage before applying the saving throw; each creature affected makes only one save. A Hangfire Kiln Seam erupts only once and leaves no hazard. Gamma can have only one Hangfire casting pending at a time; creating a new one ends the older one. A pending Hangfire ends if Gamma dies."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "legendary": [
+        {
+          "name": "Eye Ray",
+          "entries": [
+            "Gamma uses one Eye Ray he hasn't used since the start of his most recent turn."
+          ]
+        },
+        {
+          "name": "Searwind",
+          "entries": [
+            "Gamma flies up to 75 feet without provoking opportunity attacks."
+          ]
+        },
+        {
+          "name": "Vent Heat (Costs 2 Actions)",
+          "entries": [
+            "Each creature Gamma chooses within 20 feet must succeed on a {@dc 26} Strength saving throw or be pushed up to 20 feet directly away from him. This movement can trigger an existing Brand of the Kiln or Flashfire Kiln Seam if the creature hasn't already made that hazard's save."
+          ]
+        }
+      ],
+      "legendaryActions": 4,
+      "conditionInflict": [
+        "blinded"
+      ],
+      "damageTags": [
+        "F"
+      ],
+      "savingThrowForced": [
+        "constitution",
+        "dexterity",
+        "strength"
+      ],
+      "savingThrowForcedLegendary": [
+        "constitution",
+        "dexterity",
+        "strength"
+      ],
+      "pbNote": "+11"
+    },
+    {
+      "name": "Ascendant Overseer - Zeta, the Whiteout",
+      "shortName": "Zeta",
+      "source": "agidm",
+      "size": [
+        "H"
+      ],
+      "type": "aberration",
+      "alignment": [
+        "L",
+        "E"
+      ],
+      "ac": [
+        {
+          "ac": 30,
+          "from": [
+            "natural armor"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 3990,
+        "formula": "60d100 + 960"
+      },
+      "speed": {
+        "walk": 25,
+        "fly": 160,
+        "canHover": true
+      },
+      "str": 25,
+      "dex": 36,
+      "con": 42,
+      "int": 36,
+      "wis": 28,
+      "cha": 30,
+      "save": {
+        "dex": "+24",
+        "con": "+27",
+        "int": "+24",
+        "wis": "+20",
+        "cha": "+21"
+      },
+      "skill": {
+        "acrobatics": "+24",
+        "arcana": "+24",
+        "intimidation": "+21",
+        "perception": "+20"
+      },
+      "senses": [
+        "truesight 300 ft."
+      ],
+      "passive": 30,
+      "languages": [
+        "Deep Speech",
+        "telepathy 120 ft."
+      ],
+      "cr": {
+        "cr": "40"
+      },
+      "pbNote": "+11",
+      "resist": [
+        "fire",
+        "force",
+        "psychic"
+      ],
+      "immune": [
+        "radiant",
+        "poison",
+        {
+          "immune": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks"
+        }
+      ],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "frightened",
+        "paralyzed",
+        "poisoned"
+      ],
+      "trait": [
+        {
+          "name": "Legendary Resistance (7/Day)",
+          "entries": [
+            "If Zeta fails a saving throw, she can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Arcane Photogenesis",
+          "entries": [
+            "Zeta's rays, hand beams, and Whiteout are magical, but they are not spells. All damage she deals with these abilities is radiant."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Zeta uses Twin Palms or, if she has locked a firing lane with Align Palms, Converging Palms. She then uses four different Eye Rays. Before choosing those rays, Zeta can spend two unspent legendary actions from her current pool to use six different Eye Rays instead. Resolve the rays one at a time in any order. Multiple different rays can target the same creature."
+          ]
+        },
+        {
+          "name": "Twin Palms",
+          "entries": [
+            "Zeta fires two separate beams at two different creatures, or focuses both hands on one creature. Each target must be a creature she can see within 180 feet. Each target makes a {@dc 28} Dexterity saving throw, taking 66 ({@damage 12d10}) radiant damage from a separate beam or 110 ({@damage 20d10}) radiant damage from the focused beam on a failed save, or half as much damage on a successful one."
+          ]
+        },
+        {
+          "name": "Converging Palms",
+          "entries": [
+            "Zeta can use this action only on her turn, and only if she still has a firing lane locked by Align Palms on her previous turn. She discharges into the locked 180-foot-long, 20-foot-wide line; she cannot move or rotate the line. Each creature in the line that doesn't have total cover from Zeta makes a {@dc 28} Dexterity saving throw, taking 154 ({@damage 28d10}) radiant damage on a failed save or half as much damage on a successful one.",
+            "On a failed save, the creature also suffers Whiteout for 1 minute. While affected, it is {@condition blinded}. Darkvision, truesight, and effects that would let it see despite the blindness do not function for it. Senses that do not rely on sight, such as blindsight and tremorsense, still function normally. A creature immune to the blinded condition does not suffer Whiteout. An affected creature repeats a {@dc 28} Constitution saving throw at the end of each of its turns, ending the effect on itself on a success. Zeta's firing lane is no longer locked after discharge."
+          ]
+        },
+        {
+          "name": "Eye Rays",
+          "entries": [
+            "Each ray targets a creature Zeta can see within 120 feet unless it targets a point instead. She must see a point she targets within 120 feet and have a clear path to it.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Zenith Ray.",
+                  "entry": "The target makes a {@dc 28} Dexterity saving throw, taking 93 ({@damage 17d10}) radiant damage on a failed save or half as much damage on a successful one."
+                },
+                {
+                  "type": "item",
+                  "name": "Ricochet Ray.",
+                  "entry": "The target makes a {@dc 26} Dexterity saving throw, taking 71 ({@damage 13d10}) radiant damage on a failed save or half as much damage on a successful one. On a failure, Zeta can bounce the ray to one different creature she can see within 30 feet of the first, provided the second creature does not have total cover from the first. The second creature makes the same save, taking 33 ({@damage 6d10}) radiant damage on a failed save or half as much damage on a successful one. The ray cannot bounce again."
+                },
+                {
+                  "type": "item",
+                  "name": "Beacon Ray.",
+                  "entry": "The target makes a {@dc 26} Dexterity saving throw, taking 55 ({@damage 10d10}) radiant damage on a failed save or half as much damage on a successful one. On a failure, the target sheds dim light in a 10-foot radius and gains no benefit from being invisible until the end of its next turn. The light doesn't reveal the target through total cover."
+                },
+                {
+                  "type": "item",
+                  "name": "Afterimage Ray.",
+                  "entry": "The target makes a {@dc 26} Wisdom saving throw, taking 49 ({@damage 9d10}) radiant damage on a failed save or half as much damage on a successful one. On a failure, it can't take reactions until the start of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Dazzle Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 44 ({@damage 8d10}) radiant damage on a failed save or half as much damage on a successful one. On a failure, it is {@condition blinded} until the end of its next turn. This blindness is not Whiteout."
+                },
+                {
+                  "type": "item",
+                  "name": "Daybreak Ray.",
+                  "entry": "Each creature in a 10-foot-radius sphere centered on a point within range makes a {@dc 26} Dexterity saving throw, taking 38 ({@damage 7d10}) radiant damage on a failed save or half as much damage on a successful one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Align Palms",
+          "entries": [
+            "Zeta visibly marks out a 180-foot-long, 20-foot-wide line originating from her space. The line hovers in place as a harmless lattice of light, clearly tracing the entire threatened area. It remains locked through the end of Zeta's next turn unless she discharges it with Converging Palms, moves or is moved from the space where she locked it, becomes {@condition incapacitated}, or dies. She cannot use Align Palms on a turn when she used Converging Palms, and she cannot realign an already locked lane."
+          ]
+        }
+      ],
+      "legendary": [
+        {
+          "name": "Eye Ray",
+          "entries": [
+            "Zeta uses one Eye Ray she hasn't used since the start of her most recent turn."
+          ]
+        },
+        {
+          "name": "Wingflare Step",
+          "entries": [
+            "Zeta flies up to 80 feet without provoking opportunity attacks. Moving out of her space ends any firing lane she has locked."
+          ]
+        },
+        {
+          "name": "Palm Flare (Costs 2 Actions)",
+          "entries": [
+            "One creature Zeta can see within 180 feet makes a {@dc 28} Dexterity saving throw, taking 66 ({@damage 12d10}) radiant damage on a failed save or half as much damage on a successful one. This flare neither changes nor discharges a locked firing lane."
+          ]
+        }
+      ],
+      "legendaryActions": 4,
+      "conditionInflict": [
+        "blinded"
+      ],
+      "damageTags": [
+        "R"
+      ],
+      "damageTagsLegendary": [
+        "R"
+      ],
+      "savingThrowForced": [
+        "constitution",
+        "dexterity",
+        "wisdom"
+      ],
+      "savingThrowForcedLegendary": [
+        "constitution",
+        "dexterity",
+        "wisdom"
+      ]
+    },
+    {
+      "name": "Ascendant Overseer - Theta, the Last Round",
+      "shortName": "Theta",
+      "source": "agidm",
+      "size": [
+        "H"
+      ],
+      "type": "aberration",
+      "alignment": [
+        "L",
+        "E"
+      ],
+      "ac": [
+        {
+          "ac": 31,
+          "from": [
+            "natural armor"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 4110,
+        "formula": "60d100 + 1080"
+      },
+      "speed": {
+        "walk": 60,
+        "fly": 100,
+        "canHover": true
+      },
+      "str": 44,
+      "dex": 34,
+      "con": 46,
+      "int": 22,
+      "wis": 28,
+      "cha": 24,
+      "save": {
+        "str": "+28",
+        "dex": "+23",
+        "con": "+29",
+        "int": "+17",
+        "wis": "+20"
+      },
+      "skill": {
+        "athletics": "+39",
+        "acrobatics": "+23",
+        "insight": "+20",
+        "perception": "+20"
+      },
+      "senses": [
+        "truesight 300 ft."
+      ],
+      "passive": 30,
+      "languages": [
+        "Deep Speech",
+        "telepathy 120 ft."
+      ],
+      "cr": {
+        "cr": "40"
+      },
+      "pbNote": "+11",
+      "resist": [
+        "psychic",
+        "necrotic",
+        "radiant"
+      ],
+      "immune": [
+        "force",
+        "poison",
+        {
+          "immune": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks"
+        }
+      ],
+      "conditionImmune": [
+        "charmed",
+        "frightened",
+        "paralyzed",
+        "poisoned"
+      ],
+      "trait": [
+        {
+          "name": "Legendary Resistance (7/Day)",
+          "entries": [
+            "If Theta fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Shock Knuckles",
+          "entries": [
+            "Theta's unarmed strikes are magical. Their bludgeoning damage represents the blow itself; their force damage represents the impact wave. Resolve the two damage types separately."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Theta makes one Rangefinder Jab, one Clinch Hook, and one Impact Cross, in that order. He can replace Impact Cross with Skull Check if he is grappling a creature with Clinch Hook. He then uses four different Eye Rays. Before choosing the rays, Theta can spend two unspent legendary actions from his current pool to use six different Eye Rays instead. Resolve the rays one at a time in any order. Multiple different rays can target the same creature."
+          ]
+        },
+        {
+          "name": "Rangefinder Jab",
+          "entries": [
+            "{@atk mw} {@hit 28} to hit, reach 15 ft., one target. {@h}18 ({@damage 4d8}) bludgeoning damage plus 44 ({@damage 8d10}) force damage. Immediately before this attack, Theta can move up to 15 feet toward the target without provoking opportunity attacks. This movement does not count against his speed."
+          ]
+        },
+        {
+          "name": "Clinch Hook",
+          "entries": [
+            "{@atk mw} {@hit 28} to hit, reach 15 ft., one target. {@h}18 ({@damage 4d8}) bludgeoning damage plus 55 ({@damage 10d10}) force damage. If the target is Huge or smaller, it must succeed on a {@dc 28} Strength saving throw or be {@condition grappled} (escape {@dc 28}). Theta can hold only one creature with this grapple at a time; a new clinch releases the previous one."
+          ]
+        },
+        {
+          "name": "Impact Cross",
+          "entries": [
+            "{@atk mw} {@hit 28} to hit, reach 15 ft., one target. {@h}22 ({@damage 5d8}) bludgeoning damage plus 77 ({@damage 14d10}) force damage. The target must succeed on a {@dc 28} Strength saving throw or be pushed up to 20 feet directly away from Theta. Theta can release his own grapple before resolving the push. If the push is stopped early by a solid surface, including a wall of the Last Round, the target takes an additional 27 ({@damage 6d8}) force damage."
+          ]
+        },
+        {
+          "name": "Skull Check",
+          "entries": [
+            "{@atk mw} {@hit 28} to hit, reach 15 ft., one creature Theta is grappling with Clinch Hook. {@h}27 ({@damage 6d8}) bludgeoning damage plus 66 ({@damage 12d10}) force damage. The target must make a {@dc 28} Constitution saving throw. On a failed save, its Intelligence score is reduced by 1, or by 3 if it fails by 5 or more. This reduction can accumulate to a maximum of 3 and can't reduce Intelligence below 1. It lasts for 1 minute from the first failure; further hits do not extend it. The target repeats the save at the end of each of its turns, ending the entire reduction on a success. This attack does not stun the target."
+          ]
+        },
+        {
+          "name": "Eye Rays",
+          "entries": [
+            "Each ray targets one creature Theta can see within 120 feet unless it targets a point instead. Theta must see a targeted point within 120 feet and have a clear path to it.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Drive Ray.",
+                  "entry": "The target makes a {@dc 28} Dexterity saving throw, taking 49 ({@damage 9d10}) force damage on a failed save or half as much damage on a successful one."
+                },
+                {
+                  "type": "item",
+                  "name": "Corner Ray.",
+                  "entry": "The target makes a {@dc 26} Strength saving throw, taking 44 ({@damage 8d10}) force damage on a failed save or half as much damage on a successful one. On a failure, Theta pushes it up to 15 feet horizontally in a direction he chooses."
+                },
+                {
+                  "type": "item",
+                  "name": "Crosswind Ray.",
+                  "entry": "Each creature in a 10-foot-radius sphere centered on a point within range makes a {@dc 26} Dexterity saving throw, taking 38 ({@damage 7d10}) force damage on a failed save or half as much damage on a successful one."
+                },
+                {
+                  "type": "item",
+                  "name": "Sweep Ray.",
+                  "entry": "The target makes a {@dc 26} Dexterity saving throw, taking 33 ({@damage 6d10}) force damage on a failed save or half as much damage on a successful one. On a failure, the target is also knocked {@condition prone}."
+                },
+                {
+                  "type": "item",
+                  "name": "Stagger Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 27 ({@damage 6d8}) force damage on a failed save or half as much damage on a successful one. On a failure, the target can't take reactions until the start of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Slip Ray.",
+                  "entry": "The target makes a {@dc 26} Strength saving throw, taking 22 ({@damage 5d8}) force damage on a failed save or half as much damage on a successful one. On a failure, Theta moves the target up to 10 feet horizontally to an unoccupied space he can see, then can move up to 10 feet toward it without provoking opportunity attacks. Theta can decline either movement."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Cut Off the Ring",
+          "entries": [
+            "Theta moves up to 30 feet along a surface or flies up to 30 feet. This movement does not provoke opportunity attacks or count against his speed, and cannot cross the walls of the Last Round."
+          ]
+        }
+      ],
+      "legendary": [
+        {
+          "name": "Eye Ray",
+          "entries": [
+            "Theta uses one Eye Ray he hasn't used since the start of his most recent turn."
+          ]
+        },
+        {
+          "name": "Footwork",
+          "entries": [
+            "Theta moves up to 30 feet without provoking opportunity attacks. This movement cannot cross the walls of the Last Round."
+          ]
+        },
+        {
+          "name": "The Last Round (Costs 4 Actions)",
+          "entries": [
+            "Once per day, while at half his hit point maximum or less, Theta chooses one Huge or smaller creature he can see within 60 feet. A transparent 30-foot cube of magical force appears in an unoccupied space on solid ground entirely within 90 feet that Theta can see. The cube includes a floor and ceiling. Theta and the chosen opponent teleport to separate, non-overlapping spaces inside it that Theta chooses; both must fit. There is no initial saving throw. If no such placement exists, Theta cannot use this action.",
+            "Only Theta and the chosen creature can occupy the ring. The boundary provides total cover in both directions and blocks all movement, attacks, spells, and other effects through it, including ethereal travel. The posts below are the only exception. Neither participant can leave via teleportation or planar travel unless they first succeed on a {@dc 28} Charisma saving throw as part of attempting that travel. On success the ring ends and the travel resolves normally; on failure they stay inside and any action or resource used for the attempt is spent. Theta cannot dismiss the ring at will.",
+            "Four visible anchor posts occupy its ground-level corners (AC 25, 90 hit points each; immune to poison and psychic damage). A post can be targeted from either side of the boundary by attacks and effects capable of damaging objects. Damage to a post does not spill across the boundary. Destroying any two posts ends the ring. Otherwise, the ring ends at the end of Theta's third turn after it appeared, or immediately if either participant dies or becomes {@condition incapacitated}. The boundary itself has no hit points. Nothing prevents the participants from fighting, moving, or casting inside the ring."
+          ]
+        }
+      ],
+      "legendaryActions": 4,
+      "conditionInflict": [
+        "grappled",
+        "prone"
+      ],
+      "damageTags": [
+        "B",
+        "O"
+      ],
+      "damageTagsLegendary": [
+        "O"
+      ],
+      "savingThrowForced": [
+        "constitution",
+        "dexterity",
+        "strength"
+      ],
+      "reaction": [
+        {
+          "name": "Counterpunch",
+          "entries": [
+            "When a creature within 15 feet of Theta that he can see misses him with a melee attack, Theta makes an unarmed strike against that creature. {@atk mw} {@hit 28} to hit, reach 15 ft., one target. {@h}9 ({@damage 2d8}) bludgeoning damage plus 44 ({@damage 8d10}) force damage."
+          ]
+        }
+      ],
+      "savingThrowForcedLegendary": [
+        "charisma",
+        "dexterity",
+        "strength",
+        "constitution"
+      ]
+    },
+    {
+      "name": "Ascendant Overseer - Eta, the Hollow Marrow",
+      "shortName": "Eta",
+      "source": "agidm",
+      "size": [
+        "H"
+      ],
+      "type": "aberration",
+      "alignment": [
+        "L",
+        "E"
+      ],
+      "ac": [
+        {
+          "ac": 30,
+          "from": [
+            "natural armor"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 3915,
+        "formula": "58d100 + 986"
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 150,
+        "canHover": true
+      },
+      "str": 30,
+      "dex": 38,
+      "con": 44,
+      "int": 30,
+      "wis": 28,
+      "cha": 26,
+      "save": {
+        "dex": "+25",
+        "con": "+28",
+        "int": "+21",
+        "wis": "+20",
+        "cha": "+19"
+      },
+      "skill": {
+        "acrobatics": "+25",
+        "perception": "+20",
+        "stealth": "+36",
+        "insight": "+20"
+      },
+      "senses": [
+        "truesight 300 ft."
+      ],
+      "passive": 30,
+      "languages": [
+        "Deep Speech",
+        "telepathy 120 ft."
+      ],
+      "cr": {
+        "cr": "40"
+      },
+      "pbNote": "+11",
+      "resist": [
+        "cold",
+        "force",
+        "psychic"
+      ],
+      "immune": [
+        "necrotic",
+        "poison",
+        {
+          "immune": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks"
+        }
+      ],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "frightened",
+        "paralyzed",
+        "poisoned"
+      ],
+      "trait": [
+        {
+          "name": "Legendary Resistance (7/Day)",
+          "entries": [
+            "If Eta fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Knife from His Own Bones",
+          "entries": [
+            "Eta's Marrowblade is a magical weapon grown from his own bones. Its damage and all damage from Eta's rays and rot are necrotic. Gravefold, his eye rays, and his rot are magical abilities, not spells."
+          ]
+        },
+        {
+          "name": "Ambush Cut (Once per Turn)",
+          "entries": [
+            "When Eta hits with Marrowblade while invisible from Gravefold and the target can't see him, the hit deals an extra 44 ({@damage 8d10}) necrotic damage. This does not make the target surprised or cause it to lose a turn. Gravefold ends after the attack resolves, hit or miss."
+          ]
+        },
+        {
+          "name": "Marrow Rot",
+          "entries": [
+            "When an effect applies Marrow Rot, reduce the target's hit point maximum by up to 40. Eta's Marrow Rot can reduce a creature's hit point maximum by at most 120 total, and never below 1. The reduction is separate from the effect's damage and lasts until the creature finishes a long rest or is targeted by {@spell greater restoration}.",
+            "A failed Marrowblade save can also put one Wither mark on an arm or leg Eta chooses, to a maximum of two marks per creature, both on that same limb. A creature without an eligible limb can still lose maximum hit points. To erase one mark, a creature can use its action to touch itself or an ally and expend a spell slot of 3rd level or higher, without casting a spell or restoring hit points. {@spell greater restoration} or a long rest erases all marks. A creature is eligible for Sever the Shadow only if it had two marks on the same limb at the start of Eta's turn and still has both when he strikes."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Eta uses Marrowblade or Sever the Shadow, then uses four different Eye Rays. Before choosing the rays, Eta can spend two unspent legendary actions from his current pool to use six different Eye Rays instead. Resolve the rays one at a time in any order. Multiple different rays can target the same creature."
+          ]
+        },
+        {
+          "name": "Marrowblade",
+          "entries": [
+            "{@atk mw} {@hit 25} to hit, reach 15 ft., one target. {@h}82 ({@damage 15d10}) necrotic damage. This hit can gain the extra damage from Ambush Cut. The target must then succeed on a {@dc 28} Constitution saving throw or suffer Marrow Rot and gain one Wither mark if it has an eligible limb."
+          ]
+        },
+        {
+          "name": "Sever the Shadow",
+          "entries": [
+            "Eta targets one creature he can see within 15 feet that is eligible under Marrow Rot. The target makes a {@dc 28} Constitution saving throw, taking 99 ({@damage 18d10}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, the marked limb is permanently severed. On either result, erase the target's Wither marks. This action does not apply a new mark or reduce its hit point maximum.",
+            "A severed arm cannot hold objects or be used for a task requiring that arm. A severed leg halves the target's walking speed; if it has no usable legs, its walking speed is 0. Other movement speeds are unaffected. {@spell regenerate} or equivalent magic can restore the limb; a suitable prosthesis can restore its function. A rest cannot regrow it."
+          ]
+        },
+        {
+          "name": "Eye Rays",
+          "entries": [
+            "Each ray targets one creature Eta can see within 120 feet unless it targets a point instead. Eta must see a targeted point within 120 feet and have a clear path to it. Eye Rays never apply Marrow Rot or Wither marks.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Grave Ray.",
+                  "entry": "The target makes a {@dc 28} Dexterity saving throw, taking 93 ({@damage 17d10}) necrotic damage on a failed save or half as much damage on a successful one."
+                },
+                {
+                  "type": "item",
+                  "name": "Hollow Step Ray.",
+                  "entry": "The target makes a {@dc 26} Wisdom saving throw, taking 71 ({@damage 13d10}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, the target can't take reactions until the start of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Gravehook Ray.",
+                  "entry": "The target makes a {@dc 26} Strength saving throw, taking 54 ({@damage 12d8}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, Eta also pulls the target up to 20 feet straight toward himself."
+                },
+                {
+                  "type": "item",
+                  "name": "Grave Dread Ray.",
+                  "entry": "The target makes a {@dc 26} Wisdom saving throw, taking 55 ({@damage 10d10}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, the target is {@condition frightened} of Eta until the end of its next turn."
+                },
+                {
+                  "type": "item",
+                  "name": "Ashen Seal Ray.",
+                  "entry": "The target makes a {@dc 26} Constitution saving throw, taking 44 ({@damage 8d10}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, the target can't regain hit points until the start of Eta's next turn. This doesn't stop a Wither mark from being removed."
+                },
+                {
+                  "type": "item",
+                  "name": "Mourning Bloom Ray.",
+                  "entry": "Each creature in a 10-foot-radius sphere centered on a point within range makes a {@dc 26} Dexterity saving throw, taking 38 ({@damage 7d10}) necrotic damage on a failed save or half as much damage on a successful one."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Gravefold",
+          "entries": [
+            "Eta teleports up to 90 feet to an unoccupied space he can see and becomes {@condition invisible} until the end of his next turn. The invisibility ends immediately after he makes an attack, uses an Eye Ray, uses Sever the Shadow or Creeping Rot, or casts a spell. The attack that ends it is resolved while Eta is still invisible. Teleporting does not hide the sound of his arrival or make a creature surprised by itself. After using Gravefold, Eta can't use it again until the start of his next turn, even through a legendary action."
+          ]
+        }
+      ],
+      "legendary": [
+        {
+          "name": "Eye Ray",
+          "entries": [
+            "Eta uses one Eye Ray he hasn't used since the start of his most recent turn."
+          ]
+        },
+        {
+          "name": "Gravefold (Costs 2 Actions)",
+          "entries": [
+            "Eta uses Gravefold if it is available."
+          ]
+        },
+        {
+          "name": "Creeping Rot (Costs 2 Actions)",
+          "entries": [
+            "Eta chooses a creature he can see within 120 feet whose hit point maximum is currently reduced by his Marrow Rot, then a different creature he can see within 15 feet of the first. The second creature makes a {@dc 26} Constitution saving throw, taking 55 ({@damage 10d10}) necrotic damage on a failed save or half as much damage on a successful one. On a failure, Marrow Rot also reduces the second creature's hit point maximum, but doesn't give it a Wither mark. The rot cannot spread again as part of this action."
+          ]
+        }
+      ],
+      "legendaryActions": 4,
+      "conditionInflict": [
+        "frightened",
+        "invisible"
+      ],
+      "damageTags": [
+        "N"
+      ],
+      "damageTagsLegendary": [
+        "N"
+      ],
+      "savingThrowForced": [
+        "constitution",
+        "dexterity",
+        "strength",
+        "wisdom"
+      ],
+      "savingThrowForcedLegendary": [
+        "constitution",
+        "dexterity",
+        "strength",
+        "wisdom"
+      ]
+    },
+    {
       "uniqueId": "575ebb31-3336-4ac9-bfad-f33adf21f109",
       "name": "Empyrean Tempest, The Guardian of the Crossroads",
       "size": [
